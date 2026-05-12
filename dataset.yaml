@@ -1,0 +1,22 @@
+path:
+train: D:\\BaiduNetdiskDownload\\SSL-YOLO\\dataset\\img_paths_KL200\\images\\train
+val: D:\\BaiduNetdiskDownload\\SSL-YOLO\\dataset\\img_paths_KL200\\images\\val
+test: D:\\BaiduNetdiskDownload\\SSL-YOLO\\dataset\\img_paths_test_SSL\\images\\test  # test images (optional)
+
+names:
+  0: 2_Particle
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
